@@ -1,12 +1,12 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11
 
 plugins {
-    kotlin("multiplatform") version "2.2.21"
+    kotlin("multiplatform") version "2.3.0"
     `maven-publish`
 }
 
 group = "com.example"
-version = "0.1.0-SNAPSHOT"
+version = "0.1.1-SNAPSHOT"
 
 //=========================================================================================================
 //                                                Building
@@ -35,7 +35,7 @@ kotlin {
     sourceSets {
         val commonMain by getting {
             dependencies {
-                implementation("com.example:kotlin-js-webworker-library:0.1.0-SNAPSHOT")
+                implementation("com.example:kotlin-js-webworker-library:0.1.1-SNAPSHOT")
             }
         }
         val commonTest by getting {
