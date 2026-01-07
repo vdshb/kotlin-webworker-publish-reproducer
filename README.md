@@ -12,6 +12,8 @@ cd ..
 
 ### Check WorkerApi is not working as a dependency:
 
+> **_NOTE:_** Do it after publishing from previous step is finished
+
 1) Run:
 ```bash
 cd kotlin-js-webworker-consumer
