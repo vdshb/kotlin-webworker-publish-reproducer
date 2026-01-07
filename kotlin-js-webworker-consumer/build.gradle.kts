@@ -35,8 +35,7 @@ kotlin {
     sourceSets {
         val commonMain by getting {
             dependencies {
-                implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
-
+                implementation("com.example:kotlin-js-webworker-library:0.1.0-SNAPSHOT")
             }
         }
         val commonTest by getting {

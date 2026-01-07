@@ -3,6 +3,7 @@ rootProject.name = "kotlin-js-webworker-consumer"
 pluginManagement {
     repositories {
         mavenCentral()
+        mavenLocal()
     }
 }
 
@@ -10,5 +11,6 @@ pluginManagement {
 dependencyResolutionManagement {
     repositories {
         mavenCentral()
+        mavenLocal()
     }
 }
